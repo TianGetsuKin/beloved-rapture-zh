@@ -1,32 +1,47 @@
-# Beloved Rapture · 简体中文试玩补丁 r93
+# Beloved Rapture 2.0.4 · 简体中文试玩补丁 r94
 
-适用于简体中文 Windows。剧情、选项、道具和战斗说明都能用中文试玩了。任务书和怪物图鉴重新排了版，存读档菜单、战斗教程和部分日记也换成了中文。设备和语言环境要求见下方。
+**[下载中文补丁 ZIP](https://github.com/TianGetsuKin/beloved-rapture-zh/releases/download/r94/BelovedRapture_zh_Build21109705_r94.zip)**　[Steam Windows 版](https://store.steampowered.com/app/2017620/) · 2.0.4 · Build 21109705 · 汉化 r94
 
-请下载下表里的 ZIP。适用 Steam Windows 版，安装前请在游戏的「属性 → 更新」里核对 Build ID。
+**适合简体中文 Windows。** 游戏需要简体中文代码页（936）和宋体。其他语言环境或启用全局 UTF-8 时可能乱码。
 
-| 游戏 | Steam Build | 中文补丁 |
-| --- | --- | --- |
-| [Beloved Rapture](https://store.steampowered.com/app/2017620/) | 21109705 | [下载 ZIP](https://github.com/TianGetsuKin/beloved-rapture-zh/releases/download/r93/BelovedRapture_zh_Build21109705_r93.zip) |
+剧情、选项、战斗、道具、任务书和怪物图鉴已译。r94 补了 29 张带文字的图片，包括序章引文、章节标题、地名和战斗指令。
 
-### 怎么安装
+## 怎么安装
 
-1. 先退出游戏。右键 Steam 库里的游戏，选「管理 → 浏览本地文件」。
-2. 解压下载的 ZIP。按里面的「先读我.txt」备份将被覆盖的文件，备份放在游戏文件夹外。
-3. 将「覆盖到游戏目录」**里面的内容**复制到游戏根目录，合并文件夹并覆盖同名文件。
-4. 打开复制进去的 BelovedRapture 文件夹，检查 RPG_RT.ldb 和 BelovedRapture.exe 在同一层。从 Steam 正常启动即可。建议先另存一格。
+请下载上面的 ZIP，跳过 Source code。备份请放在游戏目录外。装过 r93 的玩家请先还原旧补丁。
 
-### 试玩前请看
+1. 退出游戏，备份存档。在 Steam 库右键游戏，点「属性 → 更新」核对 Build ID。
+2. 选「管理 → 浏览本地文件」，打开能看到 `BelovedRapture` 子文件夹的目录。先备份整个子文件夹。复制后 `RPG_RT.ldb` 应和 `BelovedRapture.exe` 在同一层。
+3. 解压 ZIP，将「覆盖到游戏目录」**里面的内容**复制到这里，合并文件夹并替换同名文件。
+4. 从 Steam 启动，在标题页看到「按回车键」即可。游戏标志保留英文。
 
-旧版引擎用到简体中文代码页（936）和宋体。其他系统语言、启用全局 UTF-8 的 Windows 和 Steam Deck 尚未验证，可能会出现乱码。
+## 常见问题
 
-可以把整个 BelovedRapture 子文件夹复制到别处备份，存档也请单独保留一份。补丁只替换地图、数据库、两份说明文本和界面图片，保留原程序。有些引擎提示或图片可能仍是英文。遇到乱码请先还原备份。欢迎反馈字太小、翻页错位和对话接不上的地方。
+**出现乱码或方框怎么办？**  
+先还原备份。请确认系统的非 Unicode 程序语言为简体中文，且有宋体。若系统环境不符，建议暂缓安装。
 
-这是玩家制作的免费补丁，翻译和校对有 AI 参与。已核对归档内容并在隔离副本里试过安装和还原。本次没有在 Windows 或 Steam Deck 上实机通关，长句换行、菜单显示和实际触发还需要大家帮忙看看。
+**能接着玩旧存档吗？**  
+补丁不替换存档。本次没有测试旧档，建议先备份，读档后另存一格。
 
-遇到错译、卡关或显示不全，欢迎[在这里反馈](https://github.com/TianGetsuKin/beloved-rapture-zh/issues)。带上游戏名、版本和出问题的画面，能更快找到原句。
+**装过旧补丁，或游戏更新了怎么办？**  
+游戏版本没变，先还原旧补丁再装。游戏已更新，请用 Steam 验证游戏文件完整性。Build 不同请等适配，别把旧备份盖回去。
 
-### 想换回原版
+**怎么还原？**  
+退出游戏。按「先读我.txt」放回原版地图、图片、数据库和说明文件。保留当前的存档，不要用整份旧目录覆盖新进度。
 
-退出游戏，按「先读我.txt」移除本次新增的文件，放回备份。若游戏已经更新，清理新增文件后用 Steam 验证完整性，保留新版文件。升级补丁前也请先还原。
+**有错译或文字显示不全？**  
+欢迎[在这里反馈](https://github.com/TianGetsuKin/beloved-rapture-zh/issues)。请附上游戏版本、出问题的地点或菜单，最好带一张截图。
 
-[文件校验值](https://github.com/TianGetsuKin/beloved-rapture-zh/releases/download/r93/SHA256SUMS.txt)
+## 实测和已知问题
+
+- 用经典模式开局，核对序章引文、场景字幕和第一段对话。
+
+部分引擎提示、图片和日记仍可能显示英文。
+
+2026 年 12 月 21 日在 Windows 上完成以上抽测。尚未通关，也未测试 Steam Deck。
+
+### 官方更新公告
+
+[Version 2.0.4](https://store.steampowered.com/news/app/2017620/view/529865174674310847)（2025-12-09）
+
+免费同人汉化，翻译与校对有 AI 参与。　[文件校验值](https://github.com/TianGetsuKin/beloved-rapture-zh/releases/download/r94/SHA256SUMS.txt)
